@@ -1,0 +1,166 @@
+{
+  "subsets": {
+    "DBM-Con": {
+      "raw": 40576,
+      "clean_unique": 33322,
+      "scene_clusters": 32604,
+      "splits": {
+        "train": 26657,
+        "val": 3333,
+        "test": 3332
+      },
+      "instances_total": 152499,
+      "class_splits": {
+        "train": {
+          "Crack": 23166,
+          "Peeling": 27880,
+          "Corrosion": 44732,
+          "Hole": 27945
+        },
+        "val": {
+          "Crack": 2879,
+          "Peeling": 3430,
+          "Corrosion": 4603,
+          "Hole": 2918
+        },
+        "test": {
+          "Crack": 3121,
+          "Peeling": 3658,
+          "Corrosion": 5061,
+          "Hole": 3106
+        }
+      }
+    },
+    "DBM-Stl": {
+      "raw": 5185,
+      "clean_unique": 1344,
+      "scene_clusters": 1332,
+      "splits": {
+        "train": 1076,
+        "val": 134,
+        "test": 134
+      },
+      "instances_total": 5291,
+      "class_splits": {
+        "train": {
+          "Failure": 536,
+          "Peeling": 249,
+          "Corrosion": 3300
+        },
+        "val": {
+          "Failure": 97,
+          "Peeling": 44,
+          "Corrosion": 453
+        },
+        "test": {
+          "Failure": 96,
+          "Peeling": 44,
+          "Corrosion": 472
+        }
+      }
+    },
+    "DBM-Comp": {
+      "raw": 10021,
+      "clean_unique": 4342,
+      "scene_clusters": 3813,
+      "splits": {
+        "train": 3474,
+        "val": 434,
+        "test": 434
+      },
+      "instances_total": 23783,
+      "class_splits": {
+        "train": {
+          "Normal": 12304,
+          "Loose": 176,
+          "Missing": 80,
+          "Rust": 1776,
+          "Broken cable": 6397
+        },
+        "val": {
+          "Normal": 379,
+          "Loose": 22,
+          "Missing": 10,
+          "Rust": 263,
+          "Broken cable": 773
+        },
+        "test": {
+          "Normal": 397,
+          "Loose": 23,
+          "Missing": 10,
+          "Rust": 309,
+          "Broken cable": 864
+        }
+      }
+    },
+    "DBM-Conseg": {
+      "raw": 7202,
+      "clean_unique": 5426,
+      "scene_clusters": 5362,
+      "splits": {
+        "train": 4340,
+        "val": 543,
+        "test": 543
+      },
+      "instances_total": 22174,
+      "class_splits": {
+        "train": {
+          "Crack": 1913,
+          "Efflorescence": 3845,
+          "Peeling": 1688,
+          "Exposed rebar": 717,
+          "Hole": 9196
+        },
+        "val": {
+          "Crack": 283,
+          "Efflorescence": 825,
+          "Peeling": 275,
+          "Exposed rebar": 142,
+          "Hole": 992
+        },
+        "test": {
+          "Crack": 280,
+          "Efflorescence": 651,
+          "Peeling": 285,
+          "Exposed rebar": 131,
+          "Hole": 951
+        }
+      }
+    },
+    "DBM-Stlseg": {
+      "raw": 2862,
+      "clean_unique": 939,
+      "scene_clusters": 939,
+      "splits": {
+        "train": 751,
+        "val": 94,
+        "test": 94
+      },
+      "instances_total": 5027,
+      "class_splits": {
+        "train": {
+          "Fair": 2769,
+          "Poor": 1009,
+          "Severe": 149
+        },
+        "val": {
+          "Fair": 381,
+          "Poor": 139,
+          "Severe": 23
+        },
+        "test": {
+          "Fair": 386,
+          "Poor": 148,
+          "Severe": 23
+        }
+      }
+    }
+  },
+  "grand_raw": 65846,
+  "grand_clean": 45373,
+  "grand_inst": 208774,
+  "cross_overlap": {
+    "DBM-Con<->DBM-Conseg": 4349,
+    "DBM-Stl<->DBM-Stlseg": 926
+  }
+}
