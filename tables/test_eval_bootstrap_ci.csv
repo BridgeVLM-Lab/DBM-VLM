@@ -1,0 +1,9 @@
+﻿subset,metric,n_test_images,n_boot,base_point,ours_point,diff_ours_minus_base,ci95_lo,ci95_hi,p_value_two_sided
+DBM-Con,Box_mAP50,3332,1000,43.53,43.02,-0.51,-0.95,-0.06,0.03
+DBM-Con,Box_mAP50_95,3332,1000,21.72,21.72,-0.01,-0.25,0.24,0.9
+DBM-Comp,Box_mAP50,434,1000,62.3,62.85,0.55,-6.09,6.24,0.936
+DBM-Comp,Box_mAP50_95,434,1000,40.62,40.28,-0.33,-5.62,3.28,0.734
+DBM-Conseg,Box_mAP50,543,1000,66.81,69.99,3.18,1.15,4.59,0.008
+DBM-Conseg,Box_mAP50_95,543,1000,47.36,50.48,3.12,1.71,4.24,0.001
+DBM-Conseg,Mask_mAP50,543,1000,58.53,60.03,1.5,-0.8,3.15,0.208
+DBM-Conseg,Mask_mAP50_95,543,1000,33.54,34.93,1.39,0.28,2.27,0.02

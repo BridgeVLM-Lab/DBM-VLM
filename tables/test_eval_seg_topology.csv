@@ -1,0 +1,84 @@
+﻿job_key,subset,model,seed,class_id,class_name,IoU,Dice,Tprec,Tsens,clDice
+DBM-Conseg__dbms_coco__s42,DBM-Conseg,dbms_coco,42,0,Crack,73.01,84.4,92.24,92.18,92.21
+DBM-Conseg__dbms_coco__s42,DBM-Conseg,dbms_coco,42,1,Efflorescence,66.64,79.98,85.54,72.36,78.4
+DBM-Conseg__dbms_coco__s42,DBM-Conseg,dbms_coco,42,2,Peeling,89.84,94.65,91.48,89.62,90.54
+DBM-Conseg__dbms_coco__s42,DBM-Conseg,dbms_coco,42,3,Exposed rebar,26.79,42.26,72.74,72.33,72.54
+DBM-Conseg__dbms_coco__s42,DBM-Conseg,dbms_coco,42,4,Hole,69.34,81.89,81.09,64.93,72.12
+DBM-Conseg__dbms_ours__s42,DBM-Conseg,dbms_ours,42,0,Crack,76.53,86.7,93.49,92.62,93.05
+DBM-Conseg__dbms_ours__s42,DBM-Conseg,dbms_ours,42,1,Efflorescence,64.17,78.17,83.16,73.36,77.95
+DBM-Conseg__dbms_ours__s42,DBM-Conseg,dbms_ours,42,2,Peeling,88.87,94.11,93.95,91.04,92.47
+DBM-Conseg__dbms_ours__s42,DBM-Conseg,dbms_ours,42,3,Exposed rebar,36.62,53.61,82.06,81.04,81.55
+DBM-Conseg__dbms_ours__s42,DBM-Conseg,dbms_ours,42,4,Hole,69.78,82.2,84.65,63.11,72.31
+DBM-Conseg__dbms_ours__s2026,DBM-Conseg,dbms_ours,2026,0,Crack,76.94,86.97,92.77,93.76,93.26
+DBM-Conseg__dbms_ours__s2026,DBM-Conseg,dbms_ours,2026,1,Efflorescence,62.84,77.18,85.94,72.86,78.86
+DBM-Conseg__dbms_ours__s2026,DBM-Conseg,dbms_ours,2026,2,Peeling,89.98,94.73,92.55,89.87,91.19
+DBM-Conseg__dbms_ours__s2026,DBM-Conseg,dbms_ours,2026,3,Exposed rebar,37.23,54.26,83.47,75.95,79.53
+DBM-Conseg__dbms_ours__s2026,DBM-Conseg,dbms_ours,2026,4,Hole,70.36,82.6,84.74,63.99,72.92
+DBM-Conseg__dbms_ours__s2027,DBM-Conseg,dbms_ours,2027,0,Crack,76.8,86.88,93.09,93.7,93.4
+DBM-Conseg__dbms_ours__s2027,DBM-Conseg,dbms_ours,2027,1,Efflorescence,65.5,79.16,84.04,74.07,78.74
+DBM-Conseg__dbms_ours__s2027,DBM-Conseg,dbms_ours,2027,2,Peeling,90.83,95.2,94.62,91.03,92.79
+DBM-Conseg__dbms_ours__s2027,DBM-Conseg,dbms_ours,2027,3,Exposed rebar,36.67,53.66,82.41,80.23,81.31
+DBM-Conseg__dbms_ours__s2027,DBM-Conseg,dbms_ours,2027,4,Hole,70.29,82.55,85.58,63.69,73.03
+DBM-Conseg__mask2former_swin_t__s42,DBM-Conseg,mask2former_swin_t,42,0,Crack,77.41,87.27,92.65,94.59,93.61
+DBM-Conseg__mask2former_swin_t__s42,DBM-Conseg,mask2former_swin_t,42,1,Efflorescence,71.4,83.31,81.47,83.1,82.28
+DBM-Conseg__mask2former_swin_t__s42,DBM-Conseg,mask2former_swin_t,42,2,Peeling,93.99,96.9,94.74,95.03,94.89
+DBM-Conseg__mask2former_swin_t__s42,DBM-Conseg,mask2former_swin_t,42,3,Exposed rebar,40.09,57.24,82.29,85.05,83.65
+DBM-Conseg__mask2former_swin_t__s42,DBM-Conseg,mask2former_swin_t,42,4,Hole,77.66,87.42,78.38,89.11,83.4
+DBM-Conseg__yolo11s_seg__s42,DBM-Conseg,yolo11s_seg,42,0,Crack,76.89,86.93,93.57,93.28,93.43
+DBM-Conseg__yolo11s_seg__s42,DBM-Conseg,yolo11s_seg,42,1,Efflorescence,62.26,76.74,83.51,73.53,78.21
+DBM-Conseg__yolo11s_seg__s42,DBM-Conseg,yolo11s_seg,42,2,Peeling,90.14,94.82,92.69,90.04,91.34
+DBM-Conseg__yolo11s_seg__s42,DBM-Conseg,yolo11s_seg,42,3,Exposed rebar,35.1,51.96,75.98,73.0,74.46
+DBM-Conseg__yolo11s_seg__s42,DBM-Conseg,yolo11s_seg,42,4,Hole,64.28,78.26,82.8,59.11,68.98
+DBM-Conseg__yolov12s_base__s42,DBM-Conseg,yolov12s_base,42,0,Crack,76.43,86.64,93.17,93.68,93.43
+DBM-Conseg__yolov12s_base__s42,DBM-Conseg,yolov12s_base,42,1,Efflorescence,65.46,79.12,82.69,74.72,78.5
+DBM-Conseg__yolov12s_base__s42,DBM-Conseg,yolov12s_base,42,2,Peeling,90.46,94.99,92.77,90.41,91.57
+DBM-Conseg__yolov12s_base__s42,DBM-Conseg,yolov12s_base,42,3,Exposed rebar,37.97,55.04,78.29,71.58,74.79
+DBM-Conseg__yolov12s_base__s42,DBM-Conseg,yolov12s_base,42,4,Hole,68.11,81.03,83.11,59.01,69.02
+DBM-Conseg__yolov12s_base__s2026,DBM-Conseg,yolov12s_base,2026,0,Crack,75.94,86.32,93.73,93.56,93.65
+DBM-Conseg__yolov12s_base__s2026,DBM-Conseg,yolov12s_base,2026,1,Efflorescence,64.37,78.33,84.82,74.58,79.38
+DBM-Conseg__yolov12s_base__s2026,DBM-Conseg,yolov12s_base,2026,2,Peeling,90.03,94.75,92.99,90.71,91.84
+DBM-Conseg__yolov12s_base__s2026,DBM-Conseg,yolov12s_base,2026,3,Exposed rebar,37.26,54.29,81.08,76.51,78.73
+DBM-Conseg__yolov12s_base__s2026,DBM-Conseg,yolov12s_base,2026,4,Hole,67.39,80.52,83.02,58.74,68.8
+DBM-Conseg__yolov12s_base__s2027,DBM-Conseg,yolov12s_base,2027,0,Crack,74.69,85.51,93.31,93.65,93.48
+DBM-Conseg__yolov12s_base__s2027,DBM-Conseg,yolov12s_base,2027,1,Efflorescence,67.0,80.24,83.24,74.37,78.56
+DBM-Conseg__yolov12s_base__s2027,DBM-Conseg,yolov12s_base,2027,2,Peeling,90.31,94.91,93.41,89.6,91.47
+DBM-Conseg__yolov12s_base__s2027,DBM-Conseg,yolov12s_base,2027,3,Exposed rebar,39.49,56.62,74.62,75.16,74.89
+DBM-Conseg__yolov12s_base__s2027,DBM-Conseg,yolov12s_base,2027,4,Hole,67.68,80.73,82.09,59.19,68.79
+DBM-Conseg__yolov12s_detinit__s42,DBM-Conseg,yolov12s_detinit,42,0,Crack,75.58,86.09,93.18,92.46,92.82
+DBM-Conseg__yolov12s_detinit__s42,DBM-Conseg,yolov12s_detinit,42,1,Efflorescence,68.67,81.43,87.72,73.32,79.88
+DBM-Conseg__yolov12s_detinit__s42,DBM-Conseg,yolov12s_detinit,42,2,Peeling,90.2,94.85,93.04,91.19,92.1
+DBM-Conseg__yolov12s_detinit__s42,DBM-Conseg,yolov12s_detinit,42,3,Exposed rebar,44.06,61.17,78.99,80.22,79.6
+DBM-Conseg__yolov12s_detinit__s42,DBM-Conseg,yolov12s_detinit,42,4,Hole,66.93,80.19,85.2,59.88,70.33
+DBM-Stlseg__dbms_coco__s42,DBM-Stlseg,dbms_coco,42,0,Fair,48.44,65.26,66.64,65.47,66.05
+DBM-Stlseg__dbms_coco__s42,DBM-Stlseg,dbms_coco,42,1,Poor,51.21,67.74,59.08,56.3,57.66
+DBM-Stlseg__dbms_coco__s42,DBM-Stlseg,dbms_coco,42,2,Severe,33.98,50.73,28.23,38.02,32.4
+DBM-Stlseg__dbms_detinit_nolc__s42,DBM-Stlseg,dbms_detinit_nolc,42,0,Fair,48.62,65.43,63.76,58.36,60.94
+DBM-Stlseg__dbms_detinit_nolc__s42,DBM-Stlseg,dbms_detinit_nolc,42,1,Poor,48.52,65.34,51.39,49.69,50.52
+DBM-Stlseg__dbms_detinit_nolc__s42,DBM-Stlseg,dbms_detinit_nolc,42,2,Severe,31.23,47.6,39.06,46.63,42.51
+DBM-Stlseg__dbms_ours__s42,DBM-Stlseg,dbms_ours,42,0,Fair,51.24,67.76,66.07,65.63,65.85
+DBM-Stlseg__dbms_ours__s42,DBM-Stlseg,dbms_ours,42,1,Poor,52.88,69.18,56.96,55.75,56.35
+DBM-Stlseg__dbms_ours__s42,DBM-Stlseg,dbms_ours,42,2,Severe,30.31,46.53,16.85,25.3,20.23
+DBM-Stlseg__dbms_ours__s2026,DBM-Stlseg,dbms_ours,2026,0,Fair,46.85,63.81,60.04,63.62,61.78
+DBM-Stlseg__dbms_ours__s2026,DBM-Stlseg,dbms_ours,2026,1,Poor,50.15,66.8,45.42,49.34,47.3
+DBM-Stlseg__dbms_ours__s2026,DBM-Stlseg,dbms_ours,2026,2,Severe,30.42,46.65,21.25,23.67,22.39
+DBM-Stlseg__dbms_ours__s2027,DBM-Stlseg,dbms_ours,2027,0,Fair,47.5,64.4,61.4,57.4,59.33
+DBM-Stlseg__dbms_ours__s2027,DBM-Stlseg,dbms_ours,2027,1,Poor,49.91,66.58,57.56,58.24,57.89
+DBM-Stlseg__dbms_ours__s2027,DBM-Stlseg,dbms_ours,2027,2,Severe,36.85,53.86,40.01,32.13,35.64
+DBM-Stlseg__mask2former_swin_t__s42,DBM-Stlseg,mask2former_swin_t,42,0,Fair,50.91,67.47,64.7,72.9,68.56
+DBM-Stlseg__mask2former_swin_t__s42,DBM-Stlseg,mask2former_swin_t,42,1,Poor,51.5,67.99,57.55,66.2,61.57
+DBM-Stlseg__mask2former_swin_t__s42,DBM-Stlseg,mask2former_swin_t,42,2,Severe,45.28,62.33,60.67,54.27,57.29
+DBM-Stlseg__yolo11s_seg__s42,DBM-Stlseg,yolo11s_seg,42,0,Fair,46.52,63.5,64.11,60.09,62.04
+DBM-Stlseg__yolo11s_seg__s42,DBM-Stlseg,yolo11s_seg,42,1,Poor,57.77,73.24,56.07,62.36,59.05
+DBM-Stlseg__yolo11s_seg__s42,DBM-Stlseg,yolo11s_seg,42,2,Severe,36.58,53.56,25.24,32.66,28.48
+DBM-Stlseg__yolov12s_base__s42,DBM-Stlseg,yolov12s_base,42,0,Fair,49.4,66.13,66.81,65.21,66.0
+DBM-Stlseg__yolov12s_base__s42,DBM-Stlseg,yolov12s_base,42,1,Poor,47.21,64.14,50.2,52.8,51.47
+DBM-Stlseg__yolov12s_base__s42,DBM-Stlseg,yolov12s_base,42,2,Severe,39.5,56.63,32.66,35.65,34.09
+DBM-Stlseg__yolov12s_base__s2026,DBM-Stlseg,yolov12s_base,2026,0,Fair,54.52,70.57,69.18,65.68,67.39
+DBM-Stlseg__yolov12s_base__s2026,DBM-Stlseg,yolov12s_base,2026,1,Poor,56.12,71.89,56.77,56.89,56.83
+DBM-Stlseg__yolov12s_base__s2026,DBM-Stlseg,yolov12s_base,2026,2,Severe,37.99,55.06,14.67,25.52,18.63
+DBM-Stlseg__yolov12s_base__s2027,DBM-Stlseg,yolov12s_base,2027,0,Fair,48.31,65.15,66.05,64.14,65.08
+DBM-Stlseg__yolov12s_base__s2027,DBM-Stlseg,yolov12s_base,2027,1,Poor,51.9,68.33,53.18,58.09,55.52
+DBM-Stlseg__yolov12s_base__s2027,DBM-Stlseg,yolov12s_base,2027,2,Severe,40.75,57.91,17.98,19.82,18.86
+DBM-Stlseg__yolov12s_detinit__s42,DBM-Stlseg,yolov12s_detinit,42,0,Fair,48.32,65.16,63.98,66.97,65.44
+DBM-Stlseg__yolov12s_detinit__s42,DBM-Stlseg,yolov12s_detinit,42,1,Poor,48.91,65.69,50.79,52.27,51.52
+DBM-Stlseg__yolov12s_detinit__s42,DBM-Stlseg,yolov12s_detinit,42,2,Severe,32.96,49.58,7.99,14.17,10.22

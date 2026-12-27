@@ -1,10 +1,8 @@
-# data.yaml
-path: 
-train: train/images                                    
-val: val/images                                         
-test: test/images    
+path: ./data/DBM-Con
+train: train/images
+val: val/images
+test: test/images
 nc: 4
-
 names:
   0: Crack
   1: Peeling

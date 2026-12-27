@@ -1,0 +1,13 @@
+﻿Subset,Model,Conf_Thr,IoU_Thr,Images,GT_Instances,TP,FP,FN,Precision_pct,Recall_pct,F1_pct,FP_per_Image
+DBM-Comp,yolov12s_base,0.15,0.5,7,64,4,8,60,33.33,6.25,10.53,1.14
+DBM-Comp,yolov12s_base,0.25,0.5,7,64,2,5,62,28.57,3.12,5.63,0.71
+DBM-Comp,dbms_ours,0.15,0.5,7,64,6,8,58,42.86,9.38,15.38,1.14
+DBM-Comp,dbms_ours,0.25,0.5,7,64,3,5,61,37.5,4.69,8.33,0.71
+DBM-Stl,yolov12s_base,0.15,0.5,7,67,19,26,48,42.22,28.36,33.93,3.71
+DBM-Stl,yolov12s_base,0.25,0.5,7,67,16,15,51,51.61,23.88,32.65,2.14
+DBM-Stl,dbms_ours,0.15,0.5,7,67,20,43,47,31.75,29.85,30.77,6.14
+DBM-Stl,dbms_ours,0.25,0.5,7,67,19,21,48,47.5,28.36,35.51,3.0
+DBM-Con,yolov12s_base,0.15,0.5,7,13,0,0,13,0.0,0.0,0.0,0.0
+DBM-Con,yolov12s_base,0.25,0.5,7,13,0,0,13,0.0,0.0,0.0,0.0
+DBM-Con,dbms_ours,0.15,0.5,7,13,1,2,12,33.33,7.69,12.5,0.29
+DBM-Con,dbms_ours,0.25,0.5,7,13,1,1,12,50.0,7.69,13.33,0.14

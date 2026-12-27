@@ -1,13 +1,11 @@
-# data.yaml
-path: 
-train: train/images                                    
-val: val/images                                         
-test: test/images    
+path: ./data/DBM-Comp
+train: train/images
+val: val/images
+test: test/images
 nc: 5
-
 names:
   0: Normal
   1: Loose
   2: Missing
   3: Rust
-  4: Broken-cab
+  4: Broken cable
